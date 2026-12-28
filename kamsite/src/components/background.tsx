@@ -7,9 +7,9 @@ export function Background() {
         Background
       </h2>
       <p className="mt-4 max-w-[42rem]">
-        My research background spans speech neuroprosthetics at Stanford NPTL
-        and neural activity modeling with the UCSC Braingeneers. Earlier
-        experiences at NASA Ames and UC San Diego helped shape my interest in
+        Alongside my full-time role at Tacit, I have part-time affiliations
+        with Stanford NPTL, in speech neuroprosthetics, and the UCSC
+        Braingeneers, in neural activity modeling. Earlier experiences at NASA Ames and UC San Diego helped shape my interest in
         neural interfaces and applied machine learning.
       </p>
       <ul className="mt-5 space-y-3">

@@ -3,7 +3,7 @@ import { Inter } from 'next/font/google'
 import { ThemeProvider } from '@/components/theme-provider'
 import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/footer'
-import { shortDescription, siteName, siteUrl } from '@/lib/site-data'
+import { siteName, siteUrl } from '@/lib/site-data'
 import '@/styles/globals.css'
 
 const inter = Inter({ subsets: ['latin'] })
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     default: siteName,
     template: `%s | ${siteName}`,
   },
-  description: `${siteName}: ${shortDescription.toLowerCase()} working on speech brain–computer interfaces, models of neural activity, and tools for electrophysiology data.`,
+  description: `${siteName}: machine learning research scientist at Tacit with a research background in speech brain–computer interfaces, models of neural activity, and tools for electrophysiology data.`,
   icons: {
     icon: '/favicon.png?v=2',
     shortcut: '/favicon.ico?v=2',

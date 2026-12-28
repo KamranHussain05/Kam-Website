@@ -25,6 +25,19 @@ const threads: Thread[] = [
     ],
   },
   {
+    title: 'Foundation model for brain organoids',
+    body: (
+      <>
+        A 2026 preprint introduces PULSE, a foundation model trained on over
+        900 hours of organoid recordings, and uses it to study network
+        development in disease models.
+      </>
+    ),
+    links: [
+      { label: 'Preprint', href: '/research/#pulse-organoid-foundation-model', internal: true },
+    ],
+  },
+  {
     title: 'Neural population forecasting',
     body: (
       <>

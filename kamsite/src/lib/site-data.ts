@@ -290,14 +290,24 @@ export type BackgroundEntry = {
   role?: string
   /** Leave undefined until the owner confirms dates. */
   dates?: string
-  topic: string
+  topic?: string
 }
 
 /**
- * Prioritized research roles. Earlier roles (NASA Ames, UC San Diego, Tacit AI,
- * TensorLearn) appear here only once their roles and dates are confirmed.
+ * Current role first, then the fellowship and part-time research affiliations.
+ * Earlier roles (NASA Ames, UC San Diego, TensorLearn) appear here only once their roles and dates are confirmed.
  */
 export const background: BackgroundEntry[] = [
+  {
+    organization: 'Tacit',
+    role: 'Machine learning research scientist',
+    dates: 'January 2027–present',
+  },
+  {
+    organization: 'General Catalyst Research Fellowship',
+    role: 'Research fellow',
+    dates: 'January–March 2027',
+  },
   {
     organization: 'Stanford Neural Prosthetics Translational Laboratory (NPTL)',
     href: 'https://nptl.stanford.edu/',

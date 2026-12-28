@@ -13,7 +13,8 @@ export function Hero() {
             {shortDescription}
           </p>
           <p className="mt-5">
-            I work on speech brain–computer interfaces, models of neural
+            I&apos;m a machine learning research scientist at Tacit. My research
+            background spans speech brain–computer interfaces, models of neural
             activity, and tools for analyzing electrophysiology data.
           </p>
           <ProfileLinks className="mt-5" />
